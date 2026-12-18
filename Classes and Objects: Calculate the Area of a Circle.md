@@ -12,8 +12,10 @@ To write a Python program that calculates the **area of a circle** based on the 
 
 ## 🧾 Program
 
-Add code here
+<img width="1260" height="290" alt="Screenshot 2026-12-18 150128" src="https://github.com/user-attachments/assets/4d5b23f3-42da-4546-9d4b-418e9f357820" />
+
 
 ## Output
+<img width="1272" height="265" alt="Screenshot 2026-12-18 150135" src="https://github.com/user-attachments/assets/80f730f2-00f1-48bd-9ad3-3fbe80a2744f" />
 
 ## Result
