@@ -11,8 +11,11 @@ To write a Python program that handles an **IndexError** when trying to access a
 3. Print the result based on whether the index access succeeds or fails.
 
 ## 🧾 Program
-Add code here
+<img width="1273" height="195" alt="Screenshot 2026-12-18 150304" src="https://github.com/user-attachments/assets/2361268e-8f4d-4d7a-bed0-2e582559cdbb" />
+
 
 ## Output
+
+<img width="1267" height="266" alt="Screenshot 2026-12-18 150312" src="https://github.com/user-attachments/assets/89fcb0be-0774-42d5-86c6-f7b111ee14ac" />
 
 ## Result
